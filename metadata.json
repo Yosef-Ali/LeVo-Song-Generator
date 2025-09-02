@@ -1,0 +1,5 @@
+{
+  "name": "LeVo Song Generator",
+  "description": "An AI-powered application that generates high-quality songs from lyrics, text descriptions, and audio prompts, leveraging a simulated LeVo model.",
+  "requestFramePermissions": []
+}
